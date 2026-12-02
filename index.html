@@ -530,6 +530,25 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     margin-top: 5px;
     letter-spacing: 0.04em;
   }
+  .recommend-head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 10px;
+  }
+  .recommend-head .reviews-catch { margin-bottom: 0; }
+  .recommend-head-name {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: var(--warm-brown);
+  }
+  .recommend-head-name small {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--mid-gray);
+    margin-left: 8px;
+    letter-spacing: 0.04em;
+  }
 
   /* ══ 7. REVIEWS ══ */
   #reviews { background: var(--cream); }
@@ -952,7 +971,10 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
 <section id="recommend">
   <div class="inner reveal">
     <span class="section-label">Recommendation</span>
-    <h2 class="reviews-catch">専門家からの推薦</h2>
+    <div class="recommend-head">
+      <h2 class="reviews-catch">専門家からの推薦</h2>
+      <p class="recommend-head-name">波多真之先生<small>mamariso協会 代表／産前産後整体師</small></p>
+    </div>
     <p class="reviews-sub">mamariso協会 認定</p>
     <div class="recommend-card">
       <div class="recommend-photo">
@@ -967,9 +989,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
         「やれば変わる！」<br>
         妊娠中に整体した方と産後に会った時にこんなに違うんだって連絡くれたのが仲間としてほんとに嬉しく思いました。<br><br>
         みなさん志賀さんを頼ってみてください！
-      </p>
-      <p class="recommend-name">波多真之先生<span>mamariso協会 代表／産前産後ケア専門整体師</span></p>
-    </div>
+      </p>    </div>
   </div>
 </section>
 
