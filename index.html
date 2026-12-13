@@ -31,7 +31,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
 <title>陽（Akari）｜川越・新河岸の産後ケアサロン</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --cream: #FAF7F2;
@@ -816,6 +816,258 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     margin-bottom: 8px;
     letter-spacing: 0.18em;
   }
+
+  /* ══════════ 見やすさ改善（2026-12） ══════════
+     文字を濃く・太く、見出しを中央に、項目をカードで区切る */
+  :root { --mid-gray: #555; --font-head: 'Zen Kaku Gothic New', 'Noto Sans JP', sans-serif; }
+  body { font-weight: 400; color: #333; }
+  .section-label { text-align: center; }
+  .worries-catch, .difference-catch, .reasons-catch, .reviews-catch,
+  .offer-title, .why-catch, .faq-catch, .about-catch, .access-catch {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: clamp(20px, 5.4vw, 26px);
+    line-height: 1.6;
+    color: var(--warm-brown);
+    text-align: center;
+    letter-spacing: 0.04em;
+  }
+  .reviews-sub { text-align: center; }
+  @media (max-width: 420px) { .about-catch { font-size: 18px; letter-spacing: 0; } }
+  .recommend-head { align-items: center; text-align: center; }
+  .recommend-head-name { font-family: var(--font-head); font-weight: 500; }
+  .recommend-head-name small { display: block; margin: 4px 0 0; }
+
+  /* 悩みリスト：1つずつ白いカードに */
+  .check-list { display: flex; flex-direction: column; gap: 10px; }
+  .check-list li {
+    background: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 2px 10px rgba(107,79,58,0.08);
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+    line-height: 1.7;
+  }
+  .check-list li::before {
+    content: '✓';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    background: var(--sage);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 1px;
+  }
+
+  /* 選ばれる理由：角丸カード＋影 */
+  .reason-item {
+    background: #fff;
+    border-left: none;
+    border-top: 4px solid var(--sage);
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(107,79,58,0.08);
+  }
+  .reason-title { font-family: var(--font-head); font-weight: 700; font-size: 17px; line-height: 1.6; }
+  .reason-desc { font-size: 15px; color: #444; line-height: 1.9; }
+
+  /* 予約ボタン：大きく・はっきり */
+  .btn-reserve {
+    background: #C98E8F;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 16px;
+    padding: 18px 40px;
+    box-shadow: 0 4px 16px rgba(201,142,143,0.35);
+  }
+  .btn-line { font-weight: 700; font-size: 16px; padding: 18px 40px; }
+
+  /* 特徴タグ */
+  .feature-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; opacity: 0; animation: fadeUp 0.9s ease 0.5s forwards; }
+  .feature-tags li {
+    background: #fff;
+    border: 1px solid var(--blush);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-family: var(--font-head);
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--warm-brown);
+    line-height: 1.5;
+  }
+
+  /* 予約ボタンの安心ポイント */
+  .reserve-ease { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 2px; }
+  .hero-cta { align-items: center; }
+  .hero-cta .reserve-ease { justify-content: center; }
+  .reserve-ease li {
+    background: var(--cream);
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--warm-brown);
+  }
+  .reserve-ease li::before { content: '✓ '; color: var(--sage-dark); font-weight: 700; }
+
+  /* 初回の流れ */
+  .first-flow { margin: 0 0 34px; }
+  .first-flow-title { font-family: var(--font-head); font-weight: 700; font-size: 17px; color: var(--warm-brown); text-align: center; margin-bottom: 14px; }
+  .first-flow-list { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; counter-reset: ff; }
+  .first-flow-list li {
+    position: relative;
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px 10px 14px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(107,79,58,0.08);
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+  }
+  .first-flow-list li:not(:last-child)::after {
+    content: '▶';
+    position: absolute; right: -9px; top: 50%; transform: translateY(-50%);
+    font-size: 9px; color: var(--blush-dark);
+  }
+  .ff-icon { font-size: 24px; line-height: 1.2; }
+  .ff-name { font-family: var(--font-head); font-weight: 700; font-size: 14px; color: var(--warm-brown); line-height: 1.4; }
+  .ff-desc { font-size: 12px; color: #555; line-height: 1.6; text-align: left; }
+  @media (max-width: 600px) {
+    .first-flow-list { grid-template-columns: 1fr; gap: 14px; }
+    .first-flow-list li { flex-direction: row; flex-wrap: wrap; text-align: left; padding: 14px 16px; column-gap: 10px; }
+    .first-flow-list li:not(:last-child)::after { content: '▼'; right: auto; left: 50%; top: auto; bottom: -13px; transform: translateX(-50%); }
+    .ff-desc { flex-basis: 100%; }
+  }
+
+  /* 通ったあとの未来 */
+  #future { background: var(--warm-white); }
+  .future-catch {
+    font-family: var(--font-head); font-weight: 700;
+    font-size: clamp(20px, 5.4vw, 26px); line-height: 1.6;
+    color: var(--warm-brown); text-align: center; letter-spacing: 0.04em;
+    margin-bottom: 32px;
+  }
+  .future-list { display: flex; flex-direction: column; gap: 12px; }
+  .future-item {
+    background: #FBEFEA;
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .future-title { font-family: var(--font-head); font-weight: 700; font-size: 16px; color: var(--warm-brown); line-height: 1.6; }
+  .future-title::before { content: '🌸 '; }
+  .future-desc { font-size: 14px; color: #444; line-height: 1.8; margin-top: 4px; }
+  .hero-wish {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--warm-brown);
+    margin-top: 14px;
+  }
+  /* ファーストビュー：写真にキャッチコピーを重ねる（2026-12） */
+  .hero-catch-wrap {
+    position: relative; padding: 0; overflow: hidden; margin-bottom: 32px;
+    border-radius: 16px; box-shadow: 0 8px 28px rgba(107,79,58,0.14);
+    animation: fadeUp 0.9s ease 0.1s both;
+  }
+  .hero-catch-wrap::before {
+    display: block; opacity: 1; animation: none; z-index: 1;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.88) 0%, rgba(255,255,255,0.6) 30%, rgba(255,255,255,0) 55%);
+  }
+  .hero-bg-photo { position: relative; inset: auto; opacity: 1; margin: 0; }
+  .hero-bg-photo img {
+    height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 100%;
+  }
+  .hero-copy { position: absolute; top: 5%; left: 6%; right: 6%; z-index: 2; }
+  .hero-catch-wrap .hero-catch {
+    position: static; margin: 0; font-family: var(--font-head); font-weight: 700;
+    font-size: min(36px, 5vw); line-height: 1.5;
+    color: #5a3e2b; text-shadow: 0 0 10px rgba(255,255,255,0.95), 0 0 3px rgba(255,255,255,0.9);
+  }
+  .hero-catch-wrap .hero-sub {
+    margin: 12px 0 0; font-family: var(--font-head); font-weight: 700;
+    font-size: clamp(14px, 1.5vw, 16px); line-height: 1.75; color: var(--sage-dark);
+    text-shadow: 0 0 8px rgba(255,255,255,0.95), 0 0 3px rgba(255,255,255,0.9);
+  }
+  .hero-catch-wrap .hero-catch span { border-bottom: none; padding-bottom: 0; }
+  .hero-catch-wrap .sp-br { display: inline; }
+  .hero-catch-wrap .hero-catch u { text-decoration: none; border-bottom: 2px solid #C98E8F; padding-bottom: 2px; }
+  @media (max-width: 600px) {
+    /* スマホ：横長の写真のまま、左上の白い壁に文字を重ねる */
+    .hero-catch-wrap::before {
+      background: linear-gradient(to right, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.55) 45%, rgba(255,255,255,0) 70%);
+    }
+    .hero-bg-photo img { aspect-ratio: 3 / 2; object-position: 50% 100%; }
+    .hero-copy { top: 11px; left: 13px; right: auto; }
+    .hero-catch-wrap .hero-catch { font-size: clamp(19px, 6vw, 24px); line-height: 1.4; }
+    .hero-catch-wrap .hero-catch u { border-bottom-width: 1.5px; }
+    .hero-catch-wrap .sp-br { display: inline; }
+    .hero-catch-wrap .hero-catch span { white-space: normal; }
+    .hero-catch-wrap .hero-sub { font-size: clamp(10px, 2.9vw, 12px); line-height: 1.55; margin-top: 6px; }
+  }
+  /* 施術の流れ：イラスト版（2026-12） */
+  .first-flow-title { font-size: 19px; margin-bottom: 18px; }
+  .ff-icon { display: block; width: 76px; height: 76px; font-size: 0; }
+  .ff-icon svg { width: 100%; height: 100%; display: block; }
+  .ff-step { display: block; font-family: var(--font-head); font-size: 11px; letter-spacing: 0.12em; color: #C98E8F; margin-bottom: 2px; }
+  .first-flow-list li { padding: 18px 12px 16px; gap: 8px; }
+  @media (max-width: 600px) {
+    .first-flow-list li { display: grid; grid-template-columns: 68px 1fr; grid-template-rows: auto auto; column-gap: 14px; row-gap: 2px; align-items: center; padding: 14px 16px; }
+    .ff-icon { width: 68px; height: 68px; grid-row: 1 / 3; }
+    .ff-name { align-self: end; }
+    .ff-desc { align-self: start; }
+  }
+  /* 担当者紹介：写真を小さく、文章の横に（2026-12） */
+  .about-profile { grid-template-columns: 1fr; gap: 20px; }
+  .about-profile > div:first-child { width: 100%; max-width: 400px; margin: 0 auto; }
+  .about-profile img { border-radius: 10px !important; }
+  @media (max-width: 560px) {
+    .about-profile { grid-template-columns: 1fr; gap: 16px; }
+    .about-profile > div:first-child { max-width: 300px; }
+    .about-body { font-size: 14px; line-height: 1.9; }
+    .about-body p { margin-bottom: 10px; }
+    .about-img-name { font-size: 11px; letter-spacing: 0.06em; }
+  }
+  /* 並べかえに合わせて背景色を交互に */
+  #about { background: rgb(250,247,242); }
+  #recommend { background: rgb(254,252,249); }
+  #reviews { background: rgb(250,247,242); }
+  #faq { background: rgb(254,252,249); }
+  /* お店の中の写真（2枚並び） */
+  .salon-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 32px 0 0; }
+  .salon-photos figure { margin: 0; }
+  .salon-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 12px; }
+  .salon-photos figcaption { font-family: var(--font-head); font-weight: 700; font-size: 13px; color: var(--warm-brown); text-align: center; margin-top: 6px; }
+  /* 最後の料金コーナーの上に飾るリース写真 */
+  .offer2-wreath { display: block; width: 300px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; margin: 0 auto 20px; box-shadow: 0 6px 18px rgba(90,62,43,.12); }
+  @media (max-width: 600px) { .offer2-wreath { width: 250px; } }
+  /* いちばん下：黒をやさしいベージュに */
+  footer { background: #EDE4D8; color: #8a7462; border-top: 1px solid #e2d6c6; }
+  .footer-name { color: #5a3e2b; }
+  /* うれしいママの声：写真を小さめに */
+  .reviews-photo { max-width: 340px; height: auto; aspect-ratio: 4 / 3; }
+  @media (max-width: 600px) { .reviews-photo { max-width: 260px; } }
+  /* 最後の予約ボタンとLINEボタンを横に並べる */
+  .cta-pair { display: flex; justify-content: center; align-items: stretch; gap: 12px; flex-wrap: nowrap; width: 100%; max-width: 580px; margin: 0 auto; }
+  .cta-pair .btn-reserve, .cta-pair .btn-line { flex: 1 1 0; max-width: 280px; min-width: 0; justify-content: center; text-align: center; box-sizing: border-box; display: inline-flex; align-items: center; margin: 0; }
+  @media (max-width: 600px) {
+    .cta-pair { gap: 8px; }
+    .cta-pair .btn-reserve, .cta-pair .btn-line { font-size: 13px; padding: 15px 8px; letter-spacing: 0; gap: 5px; }
+    .cta-pair .btn-line svg { width: 18px; height: 18px; }
+  }
+  .pair-br { display: none; }
+  @media (max-width: 600px) {
+    .pair-br { display: inline; }
+    .cta-pair { max-width: 340px; }
+    .cta-pair .btn-reserve, .cta-pair .btn-line { font-size: 14px; line-height: 1.45; padding: 12px 8px; }
+  }
+  /* アクセス：入口の写真 */
+  .access-photo { margin: 0 0 16px; }
+  .access-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 12px; }
+  .access-photo figcaption { font-size: 12px; color: var(--mid-gray); text-align: center; margin-top: 6px; }
 </style>
 </head>
 <body>
@@ -826,27 +1078,36 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     <span class="hero-label">Postnatal Care Salon · Kawagoe, Saitama</span>
     <div class="hero-catch-wrap">
       <div class="hero-bg-photo">
-        <img src="images/mother-baby.jpg" alt="">
+        <img src="images/hero-treatment.jpg" alt="">
       </div>
+      <div class="hero-copy">
       <h1 class="hero-catch">
-        産後の痛みは、<br>
-        <span>当たり前じゃない</span>。
+        産後の痛み、<br>
+        <span class="nowrap">我慢する育児を<br class="sp-br"><u>卒業しませんか？</u></span>
       </h1>
+      <p class="hero-sub">腰痛・恥骨痛・股関節痛<br>
+        産後特有の痛みに根本から向き合う。</p>
+      </div>
     </div>
-    <p class="hero-sub" style="font-family:var(--font-serif);font-size:clamp(16px,2.6vw,20px);color:var(--sage-dark);line-height:1.9;margin:0 0 26px;opacity:0;animation:fadeUp 0.9s ease 0.35s forwards;">腰・股関節・肩の痛みに、3か月かけて向き合う。<br>
-      痛みに特化した、助産師による伴走型・産後リハビリ整体。</p>
     <div class="hero-body">
-      <p>助産師が一人ひとりに合わせるパーソナル整体で、<br>
-      痛みの原因になる姿勢・呼吸・身体の使い方を整え、<br>
-      運動を再開できる身体づくりまでサポートします。</p>
+      <p>助産師歴19年の専門知識と技術で支える<br>
+      産後の痛み改善に特化した専門整体。</p>
+      <p class="hero-wish">大切なわが子と、笑顔で過ごせる毎日へ。</p>
     </div>
+    <ul class="feature-tags">
+      <li>📍 川越市・新河岸駅</li>
+      <li>助産師・女性整体師</li>
+      <li>完全予約制</li>
+      <li>無料託児あり</li>
+    </ul>
     <div class="hero-cta">
-      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">初回評価・体験 8,800円 のご予約 →</a>
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">初回体験を予約する</a>
+      <ul class="reserve-ease">
+        <li>24時間ネット予約OK</li>
+        <li>かんたん入力</li>
+      </ul>
     </div>
-    <p class="hero-salon">陽 -Akari- ｜ マタニティ産後専門整体・赤ちゃん整体</p>
-    <div class="hero-salon-photo">
-      <img src="images/hero.jpg" alt="陽 -Akari- サロン外観">
-    </div>
+    <p class="hero-salon">マタニティ産後整体 陽 -Akari-</p>
   </div>
 </section>
 
@@ -854,28 +1115,20 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
 <section id="worries">
   <div class="inner reveal">
     <span class="section-label">Your Worries</span>
-    <h2 class="worries-catch">産後のママ、こんなお悩みありませんか？</h2>
+    <h2 class="worries-catch">こんなお悩みありませんか？</h2>
     <ul class="check-list">
-      <li>腰や股関節の痛みが続いている</li>
-      <li>抱っこや授乳で肩・首がガチガチになった</li>
-      <li>疲れているのに、なかなか眠れない</li>
-      <li>産後太りが気になる、体型が戻らない</li>
-      <li>歩行に違和感・膝や股関節が痛い</li>
-      <li>骨盤がグラグラする感じがする</li>
-      <li>赤ちゃんを連れて行ける整体が見つからない</li>
-      <li>育児の不安や悩みを相談できる場所がない</li>
-      <li>赤ちゃんのこと専門家に相談したい</li>
+      <li>朝起きると腰が痛い</li>
+      <li>歩くと恥骨や股関節が痛い</li>
+      <li>寝返りや立ち上がりがつらい</li>
+      <li>抱っこや授乳で背中が痛い</li>
+      <li>骨盤がぐらつく感覚がある</li>
+      <li>くしゃみや咳で尿漏れする</li>
     </ul>
     <div class="worries-close">
-      その痛み、あなたのせいではありません。<br>
       産後の体には、原因に合わせた専門のケアが必要です。
     </div>
     <div class="cta-block" style="margin-top:40px;">
-      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
-        LINEでお問い合わせ
-      </a>
-      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">ご予約はこちら →</a>
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">初回体験を予約する</a>
     </div>
   </div>
 </section>
@@ -884,47 +1137,18 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
 <section id="difference">
   <div class="inner reveal">
     <span class="section-label">Why Akari</span>
-    <h2 class="difference-catch">産後の痛みは、<br>骨盤矯正だけで変わりますか？</h2>
-    <div style="margin:8px 0 30px; border-radius:12px; overflow:hidden;">
-      <img src="images/room.jpg" alt="陽（Akari）の施術ルーム。施術ベッドと赤ちゃん用ベッドを完備した完全プライベート空間" class="lp-photo">
+    <h2 class="difference-catch">産後の痛みは<br>骨盤だけが原因ではありません</h2>
+    <div style="margin:8px auto 30px; display:flex; justify-content:center; align-items:flex-end; gap:20px;">
+      <img src="images/pelvis-hand.png" alt="手のひらにのせた骨盤のイラスト" style="height:170px; width:auto; max-width:45%; object-fit:contain; display:block;">
+      <img src="images/baby-pelvis.png" alt="骨盤の中にいるおなかの赤ちゃんのイラスト" style="height:170px; width:auto; max-width:45%; object-fit:contain; display:block;">
     </div>
     <div class="diff-body">
-      <p>産後の骨盤矯正に通ったけど、電気治療がほとんどだった——そんな声をよく聞きます。</p>
-      <p>陽（Akari）は、疼痛特化型の産後整体です。助産師として19年間産後のママたちと関わり続けてきた経験をもとに、痛みの場所だけでなく、なぜ痛むのか — 姿勢・呼吸・身体の使い方まで評価し、一人ひとりの状態に合わせて手技でしっかり整えます。</p>
+      <p>妊娠中は、お腹が大きくなるにつれて重心が変わり、姿勢や身体の使い方も変化します。</p>
+      <p>出産後も身体はすぐには元に戻りません。そこに抱っこや授乳などの育児動作が加わり、特定の筋肉や関節に負担がかかることで、痛みにつながります。</p>
+      <p>だからこそ、陽（Akari）では、痛む場所だけでなく、姿勢・呼吸・筋力・身体の使い方まで丁寧に評価します。</p>
     </div>
     <div class="diff-quote">
-      「お一人おひとりのお体に合わせた施術をご提供します。」<br>
-      <span style="font-size:13px;color:var(--mid-gray);">— 施術方針</span>
-    </div>
-    <div class="diff-cards">
-      <div class="diff-card">
-        <div class="diff-card-num">1</div>
-        <div>
-          <div class="diff-card-title">疼痛特化型・助産師による産後整体</div>
-          <div class="diff-card-desc">一般の整体と異なるところは、妊娠・出産・産後まで熟知した助産師が、あなたの痛みの原因を評価して対応します。医療の視点から安心して受けられます。</div>
-        </div>
-      </div>
-      <div class="diff-card">
-        <div class="diff-card-num">2</div>
-        <div>
-          <div class="diff-card-title">電気治療ではない、手技で整える優しい整体</div>
-          <div class="diff-card-desc">オーダーメイドで全身を整えます。施術後に「体が軽くなった」と感じていただける丁寧なアプローチ。ボキボキしない整体です。</div>
-        </div>
-      </div>
-      <div class="diff-card">
-        <div class="diff-card-num">3</div>
-        <div>
-          <div class="diff-card-title">赤ちゃんと一緒に通える</div>
-          <div class="diff-card-desc">赤ちゃんと一緒で大丈夫。泣いていても、誰かを気にする心配はありません。ベビーベッドやおもちゃもご用意しています。<br><strong>毎週月・木 10:00〜14:00は無料託児サービス</strong>もご利用ください。</div>
-        </div>
-      </div>
-      <div class="diff-card">
-        <div class="diff-card-num">4</div>
-        <div>
-          <div class="diff-card-title">完全予約制・完全プライベート空間</div>
-          <div class="diff-card-desc">他のお客様と時間が重なりません。ゆっくり、安心して施術に集中できます。</div>
-        </div>
-      </div>
+      お一人おひとりのお体に合わせた施術をご提供します。
     </div>
   </div>
 </section>
@@ -937,32 +1161,59 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     <div class="reason-list">
       <div class="reason-item">
         <span class="reason-num">Reason 01</span>
-        <div class="reason-title">助産師歴19年。産後ママと赤ちゃんのことを熟知しています</div>
-        <div class="reason-desc">産院での勤務経験をもとに、産後の体の変化・育児の悩みに専門的に対応。一般的な整体師とは異なる視点で、ママと赤ちゃん両方をサポートします。</div>
+        <div class="reason-title">助産師歴19年。産後の痛みに特化した専門整体</div>
+        <div class="reason-desc">妊娠・出産を熟知した助産師が、姿勢・呼吸・筋力まで丁寧に評価します。</div>
       </div>
       <div class="reason-item">
         <span class="reason-num">Reason 02</span>
-        <div class="reason-title">赤ちゃん連れOK。無料託児サービスもご用意</div>
-        <div class="reason-desc">授乳・おむつ替えもOK。泣いてしまっても大丈夫。赤ちゃんのペースに合わせながら、ゆっくり施術を進めます。<br>さらに、<strong>毎週月・木 10:00〜14:00は無料託児サービス</strong>をご用意。「預け先がないから通えない」を、なくしました。</div>
+        <div class="reason-title">一人ひとりに合わせたオーダーメイド施術</div>
+        <div class="reason-desc">電気治療ではなく手技とトレーニングで、育児を楽しめる身体づくりを目指します。</div>
       </div>
       <div class="reason-item">
         <span class="reason-num">Reason 03</span>
-        <div class="reason-title">完全予約制・貸切プライベートサロン</div>
-        <div class="reason-desc">他のお客様と時間が重ならないので、周りの目を気にせず通えます。授乳や育児の悩みを気兼ねなく話せる環境を整えています。</div>
+        <div class="reason-title">初回から卒業まで、担当者がかわりません</div>
+        <div class="reason-desc">毎回同じ助産師が担当。身体の変化を把握し、その時々に合わせてケアします。</div>
       </div>
       <div class="reason-item">
         <span class="reason-num">Reason 04</span>
-        <div class="reason-title">育児の相談も一緒にできる</div>
-        <div class="reason-desc">産後リハビリ整体には、育児相談の時間もございます。体のケアと育児のサポートができるのは、ここだけです。</div>
+        <div class="reason-title">ママの身体から、赤ちゃんのお悩みまで</div>
+        <div class="reason-desc">授乳や赤ちゃんの発達、育児のお悩みまで、助産師がまるごとサポートします。</div>
       </div>
       <div class="reason-item">
         <span class="reason-num">Reason 05</span>
-        <div class="reason-title">マタニティ〜産後まで継続してサポート</div>
-        <div class="reason-desc">妊娠中からご利用いただけます。経腟分娩は1ヶ月健診が終わってから、帝王切開は産後2ヶ月お傷が落ち着いてからが施術のタイミングです。</div>
+        <div class="reason-title">託児枠が人気です</div>
+        <div class="reason-desc">完全予約制・貸切なので、赤ちゃんが泣いても安心。<br><strong>毎週月・木曜日10:00〜14:00</strong>は無料託児サービスもございます。</div>
       </div>
     </div>
-    <div style="margin:36px 0 0; border-radius:12px; overflow:hidden;">
-      <img src="images/kids-space-2.jpg" alt="無料託児スペースで、スタッフが赤ちゃんと笑顔で一緒に遊ぶ様子" class="lp-photo">
+    <div class="salon-photos">
+      <figure><img src="images/room.jpg" alt="陽（Akari）の施術ルーム。施術ベッドと赤ちゃん用ベッドがある完全プライベート空間"><figcaption>施術ルーム</figcaption></figure>
+      <figure><img src="images/kids-space-2.jpg" alt="無料託児スペースで、スタッフが赤ちゃんと笑顔で一緒に遊ぶ様子"><figcaption>託児スペース</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 9. ABOUT -->
+<section id="about">
+  <div class="inner reveal">
+    <span class="section-label">About</span>
+    <h2 class="about-catch">私が担当します</h2>
+    <div class="about-profile">
+      <div>
+        <img src="images/about-baby.jpg" alt="赤ちゃんを抱っこする助産師の志賀諒子" style="width:100%;border-radius:4px;display:block;">
+        <p class="about-img-name">志賀 諒子<br>Ryoko Shiga</p>
+      </div>
+      <div class="about-body">
+        <p>助産師としてたくさんのママと赤ちゃんに関わる中で、<br>ずっと心に抱いていた想いがありました。</p>
+      <p>病院を退院してからこそ、ママにはもっとサポートが必要なのではないか。</p>
+      <p>身体に痛みがあっても、育児は待ってくれません。<br>不安や悩みがあっても、毎日は続いていきます。</p>
+      <p>そんなママたちに、我慢することが当たり前になってほしくない。</p>
+      <p>身体のことも、赤ちゃんのことも、育児のことも、安心して相談できる場所があったら。<br>一時的なケアではなく、ママと赤ちゃんの成長に長く寄り添える場所があったら。</p>
+      <p>そんな場所を、私はつくりたかった。</p>
+      </div>
+    </div>
+    <div class="about-mission">
+      「10年後も元気なママでいてほしい。<br>
+      そのための最初の一歩を、一緒に踏み出しましょう。」
     </div>
   </div>
 </section>
@@ -993,51 +1244,11 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- 5. OFFER① -->
-<section id="offer">
-  <div class="inner reveal">
-    <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
-    <h2 class="offer-title">まずは一度、体のことを<br>話しに来てください。</h2>
-    <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
-    <div class="price-list">
-      <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
-      <div class="price-row"><span class="price-name">マタニティ整体</span><span class="price-value">¥8,800</span></div>
-    </div>
-    <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
-    <div class="cta-block">
-      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
-        LINEでお問い合わせ
-      </a>
-      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">ご予約はこちら →</a>
-      <p class="note">営業日：月・水・木・金・土（隔週）｜定休日：火・日・祝<br>産後骨盤矯正は産後1ヶ月健診が終わってからお越しください</p>
-    </div>
-  </div>
-</section>
-
-<!-- 6. WHY PRICE -->
-<section id="why-price">
-  <div class="inner reveal">
-    <span class="section-label">Our Promise</span>
-    <h2 class="why-catch">初回価格でご案内する理由</h2>
-    <div class="why-body">
-      <p>陽（Akari）の初回は「お試し」ではありません。<br>
-      カウンセリングで体の状態をしっかり確認し、オーダーメイドで施術します。</p>
-      <p>価格を抑えているのは、産後のつらさを一人で抱え込まず、まず一度相談に来てほしいからです。</p>
-    </div>
-    <div class="why-promise">
-      助産師歴19年の産後ケア専門家が、<br>
-      丁寧に・楽しく・そっと整えます。<br>
-      ママと赤ちゃん、両方を照らせるサロンだからできることです。
-    </div>
-  </div>
-</section>
-
 <!-- 7. REVIEWS -->
 <section id="reviews">
   <div class="inner reveal">
     <span class="section-label">Google Reviews</span>
-    <h2 class="reviews-catch">多くのママが変化を実感されています</h2>
+    <h2 class="reviews-catch">うれしいママの声</h2>
     <p class="reviews-sub">Googleの口コミより</p>
     <div class="reviews-photo-wrap">
       <img src="images/review-photo.jpg" alt="施術の様子" class="reviews-photo">
@@ -1049,7 +1260,6 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
           <div class="review-avatar">M</div>
           <div class="review-meta">
             <span class="review-stars">★★★★★</span>
-            <span class="review-date">7日前</span>
           </div>
         </div>
         <p class="review-text">産後、身体中が痛く、寝返りをするのにも数十分、起き上がるのにも数十分かかるほどつらい日々を過ごしていました。<br><br>整形外科にも通いましたが、なかなか改善せず、どうしたらいいのか悩んでいた時に、助産師の方がやっているところなら自分の症状を伝えやすいのではないかと思い、Akariさんで施術を受けてみることにしました。<br><br>通い始めた頃は緊張していましたが、志賀さんがいつも笑顔で迎えてくださり、あっという間に通うことが楽しみになっていました。5ヶ月ほど通った今では、ぐっすり眠ることが出来るほど身体が楽になっています！あと少しで終わってしまうのが残念なほど、大切な時間を過ごさせていただいています(^^)<br><br>同じように産後の身体の痛みで悩んでいる方や、痛みだけでなく育児で悩んでいる方に、ぜひおすすめしたいです！</p>
@@ -1061,7 +1271,6 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
           <div class="review-avatar">M</div>
           <div class="review-meta">
             <span class="review-stars">★★★★★</span>
-            <span class="review-date">3週間前</span>
           </div>
         </div>
         <p class="review-text">産後の身体が辛くずっと産後整体を探していました。助産師さんが整体をやってるという安心感、子どもを連れて行けるとこが良くこちらに通うようになりました。<br><br>5回ほど通っていますが、施術後は身体が楽になっています。心地よくて眠くなります。履けなかったお気に入りのズボンが履けるようになったのは嬉しすぎました！！<br><br>お店はすごく落ち着ける雰囲気で、志賀さんも話やすくいつも話すぎてしまっていますが、何でも受け止めてくれます。わたしの癒しの場です。<br><br>託児枠の予約が取れなくても、床にマットを敷いて子どもの目線に合わせて環境を整えてくださいます。子どもが遊んでるのを横目にしながら、施術してもらう時間が幸せです。</p>
@@ -1073,7 +1282,6 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
           <div class="review-avatar">M</div>
           <div class="review-meta">
             <span class="review-stars">★★★★★</span>
-            <span class="review-date">7週間前</span>
           </div>
         </div>
         <p class="review-text">産後5ヶ月目です。歩行の違和感と膝の痛みがあり産後の骨盤矯正で通える場所を探していました。通える範囲に整体院はいくつかありましたが、マタニティ産後整体に特化しているところが今の私にはとても魅力に感じ伺わせていただきました。<br><br>予約制で貸切なので周りの目を気にせず通えますし、赤ちゃんと一緒に通えるのも強みです。助産師さんなので育児の悩みも相談できたり、自宅でのセルフトレーニング方法も教えていただけたりと、自分自身と赤ちゃんのこと両方の悩みを解決してくれるのは他に無いと思います。すでに数回通っており、徐々に痛みも和らいでいます。</p>
@@ -1085,7 +1293,6 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
           <div class="review-avatar">A</div>
           <div class="review-meta">
             <span class="review-stars">★★★★★</span>
-            <span class="review-date">10週間前</span>
           </div>
         </div>
         <p class="review-text">産後整体で伺いました。ハンドマッサージでしっかり整えていただき施術後に体が軽くなった感覚がありました。またずっと痛かったところも伸ばしてもらい楽になりました。<br><br>以前他院では、少しマッサージしてもらってからその後ほとんどが電気治療だったため、こちらの店舗に出会えて良かったです。助産師さんということもあり普通の整体よりも安心して施術を受けることができ、育児についての相談にも乗っていただけて良かったです。</p>
@@ -1108,6 +1315,37 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
   </div>
 </section>
 
+<!-- 5. OFFER① -->
+<section id="offer">
+  <div class="inner reveal">
+    <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
+    <h2 class="offer-title">一人で悩まず、<br>まずは一度ご相談ください。</h2>
+    <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
+    <div class="price-list">
+      <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
+      <div class="price-row"><span class="price-name">マタニティ整体</span><span class="price-value">¥8,800</span></div>
+    </div>
+    <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
+    <div class="first-flow">
+      <p class="first-flow-title">施術の流れ</p>
+      <ol class="first-flow-list">
+        <li><span class="ff-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#FDF3E7"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M16 22h28a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H27l-7 6v-6h-4a5 5 0 0 1-5-5V27a5 5 0 0 1 5-5z" fill="#fff"/><path fill="#F3D3CB" stroke="#D9945A" stroke-width="2.4" stroke-linejoin="round" d="M38 36h24a5 5 0 0 1 5 5v11a5 5 0 0 1-5 5h-3v6l-7-6H38a5 5 0 0 1-5-5V41a5 5 0 0 1 5-5z"/><circle cx="43" cy="47" r="1.8" fill="#D9945A"/><circle cx="50" cy="47" r="1.8" fill="#D9945A"/><circle cx="57" cy="47" r="1.8" fill="#D9945A"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M19 30h18M19 36h12"/></svg></span><span class="ff-name"><span class="ff-step">STEP 1</span>カウンセリング</span><span class="ff-desc">お悩みや出産のことをお聞きします</span></li>
+        <li><span class="ff-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#FDF3E7"/><path stroke="#D9945A" stroke-width="1.6" stroke-dasharray="3 3" d="M36 10v62"/><circle cx="36" cy="20" r="6" fill="#fff" stroke="#D9945A" stroke-width="2.4"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M36 27c-6 0-9 4-9 9v12h4v18M36 27c6 0 9 4 9 9v12h-4v18M31 48h10"/><circle cx="56" cy="50" r="8" fill="#fff" stroke="#D9945A" stroke-width="2.4"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M62 56l6 6"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M53 50l2 2 4-4"/></svg></span><span class="ff-name"><span class="ff-step">STEP 2</span>体のチェック</span><span class="ff-desc">姿勢・呼吸から痛みの原因を探します</span></li>
+        <li><span class="ff-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#FDF3E7"/><ellipse cx="40" cy="58" rx="24" ry="7" fill="#F3D3CB"/><path fill="#fff" stroke="#D9945A" stroke-width="2.4" stroke-linejoin="round" d="M18 54c0-8 4-14 9-18l3-10c1-3 5-3 5 0l-1 9 4-12c1-3 5-2 5 1l-2 12 4-10c1-3 5-2 5 1l-3 13c3-3 7-4 8-1 1 2-2 5-5 9-4 5-8 8-14 9H22c-2 0-4-1-4-3z"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M58 18l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5zM66 32l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></svg></span><span class="ff-name"><span class="ff-step">STEP 3</span>整体とトレーニング</span><span class="ff-desc">やさしい手技とトレーニングで整えます</span></li>
+        <li><span class="ff-icon"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#FDF3E7"/><path fill="#fff" stroke="#D9945A" stroke-width="2.4" stroke-linejoin="round" d="M17 38l23-19 23 19v26H17z"/><path fill="none" stroke="#D9945A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 42l28-23 28 23"/><path fill="#F3D3CB" stroke="#D9945A" stroke-width="2" stroke-linejoin="round" d="M40 58s-10-6-10-12a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 6-10 12-10 12z"/></svg></span><span class="ff-name"><span class="ff-step">STEP 4</span>おうちケア・育児相談</span><span class="ff-desc">おうちケアや育児の悩みもご相談ください</span></li>
+      </ol>
+    </div>
+    <div class="cta-block">
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">初回体験を予約する</a>
+      <ul class="reserve-ease">
+        <li>24時間ネット予約OK</li>
+        <li>かんたん入力</li>
+      </ul>
+      <p class="note">営業日：月・水・木・金・土（隔週）｜定休日：火・日・祝<br>産後骨盤矯正は産後1ヶ月健診が終わってからお越しください</p>
+    </div>
+  </div>
+</section>
+
 <!-- 8. FAQ -->
 <section id="faq">
   <div class="inner reveal">
@@ -1122,7 +1360,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">経腟分娩の方は産後1ヶ月健診が終わってからお越しください。帝王切開の方は産後2ヶ月たって、お傷の痛みが落ち着いてからであれば大丈夫です。産後数年経っていても産後であることには変わりありません。どうぞ気軽にご相談ください。</span>
+        <span class="faq-a-text">経腟分娩は1ヶ月健診後、帝王切開は産後2ヶ月以降が目安です。産後何年たっていても大丈夫です。</span>
       </div>
     </div>
 
@@ -1134,7 +1372,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">大丈夫です。すぐそばで見られます。授乳・おむつ替えも随時OKです。赤ちゃんのペースに合わせて進めますので、遠慮なくお声がけください。</span>
+        <span class="faq-a-text">大丈夫です。授乳・おむつ替えもいつでもどうぞ。</span>
       </div>
     </div>
 
@@ -1146,7 +1384,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">動きやすいズボン、伸びやすい服でいらしてください。着替えのご用意は不要です。</span>
+        <span class="faq-a-text">動きやすい服でお越しください。着替えは不要です。</span>
       </div>
     </div>
 
@@ -1158,7 +1396,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">はい、通えます。マタニティ専用メニューをご用意しています。妊娠の状態を確認しながら丁寧に対応いたします。ただし、切迫早産や前置胎盤等指摘されている方は施術出来かねます。心配な方は、医師にマタニティ整体を受けてもいいか許可をもらってください。施術後はお腹がふわふわになるので赤ちゃんのスペースも広がります。骨盤位の方は一度ご相談ください。</span>
+        <span class="faq-a-text">はい、マタニティ専用メニューがあります。切迫早産・前置胎盤などを指摘されている方は施術できません。心配な方は医師にご確認ください。骨盤位の方はご相談ください。</span>
       </div>
     </div>
 
@@ -1170,7 +1408,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">大丈夫です。まずカウンセリングから始めますので、いきなり施術ということはありません。不安なことは何でも教えてください。ご主人とご一緒に来院されてもかまいません。</span>
+        <span class="faq-a-text">カウンセリングから始めるので安心してください。ご主人とご一緒でも大丈夫です。</span>
       </div>
     </div>
 
@@ -1182,7 +1420,7 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">現金・クレジットカード・PayPay・メルペイ・d払いがご利用いただけます。</span>
+        <span class="faq-a-text">現金・クレジットカード・PayPay・メルペイ・d払い</span>
       </div>
     </div>
 
@@ -1194,51 +1432,19 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
       </button>
       <div class="faq-a">
         <span class="faq-a-label">A</span>
-        <span class="faq-a-text">キャンセルは前日までにご連絡ください。当日のキャンセルは施術料金の100%を申し受けます。ただし、日付の変更（ご予約の取り直し）の場合は無料です。ご連絡はLINEよりお願いいたします。</span>
+        <span class="faq-a-text">前日までにLINEでご連絡ください。当日キャンセルは施術料金の100%をいただきます（日付の変更は無料）。</span>
       </div>
     </div>
 
-  </div>
-</section>
-
-<!-- 9. ABOUT -->
-<section id="about">
-  <div class="inner reveal">
-    <span class="section-label">About</span>
-    <h2 class="about-catch">助産師歴19年目の産後ケア専門家が、<br>担当します。</h2>
-    <div class="about-profile">
-      <div>
-        <img src="images/about.jpg" alt="志賀諒子" style="width:100%;border-radius:4px;display:block;">
-        <p class="about-img-name">志賀 諒子<br>Ryoko Shiga</p>
-      </div>
-      <div class="about-body">
-        <p>助産師として19年。<br>たくさんのママと赤ちゃんに寄り添ってきました。</p>
-        <p>その中で感じてきたのは、<br>本当に支えが必要なのは、退院して育児が始まってからだということ。</p>
-        <p>赤ちゃんを優先し、自分のことはいつも後回し。<br>そんなママを何度も見てきました。</p>
-        <p>だからこそ、<br>ママが自分の心と身体を大切にできる場所をつくりたい。</p>
-        <p>育児も、仕事も、自分の人生も。<br>どれも諦めてほしくない。</p>
-        <p>そんな想いから生まれたのが、陽（Akari）です。</p>
-        <p>ママと赤ちゃんの未来に、陽を灯す。</p>
-        <p>一人ひとりに寄り添い、これからも伴走していきます。</p>
-        <ul class="license-list">
-          <li>助産師免許・看護師免許</li>
-          <li>産前産後専門整体師</li>
-          <li>赤ちゃん整体師</li>
-        </ul>
-      </div>
-    </div>
-    <div class="about-mission">
-      「10年後も元気なママでいてほしい。<br>
-      そのための最初の一歩を、一緒に踏み出しましょう。」
-    </div>
   </div>
 </section>
 
 <!-- 10. OFFER② -->
 <section id="offer2">
   <div class="inner reveal">
+    <img src="images/photo-wreath.jpg" alt="陽（Akari）のサロンに飾っているパンパスグラスのリース" class="offer2-wreath">
     <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
-    <h2 class="offer-title">10年後も元気なママでいるために。</h2>
+    <h2 class="offer-title">10年後も元気な<br>ママでいるために。</h2>
     <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
     <div class="price-list">
       <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
@@ -1246,11 +1452,18 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     </div>
     <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
     <div class="cta-block">
-      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
-        LINEでお問い合わせ
-      </a>
-      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">ご予約はこちら →</a>
+      <div class="cta-pair">
+        <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">初回体験を<br class="pair-br">予約する</a>
+        <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.6C6.3 2.6 1.7 6.3 1.7 10.9c0 4.1 3.7 7.6 8.6 8.2.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1-.4 5.6-3.3 7.6-5.7 1.4-1.5 2.1-3.1 2.1-4.9 0-4.6-4.6-8.3-10.2-8.3z"/><text x="12" y="12.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="5.6" fill="#06C755">LINE</text></svg>
+          <span>LINEで<br class="pair-br">相談する</span>
+        </a>
+      </div>
+      <ul class="reserve-ease">
+        <li>24時間ネット予約OK</li>
+        <li>かんたん入力</li>
+        <li>LINEで相談もOK</li>
+      </ul>
       <p class="note">営業日：月・水・木・金・土（隔週）｜定休日：火・日・祝</p>
     </div>
   </div>
@@ -1275,20 +1488,15 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     </div>
     <div class="access-row">
       <span class="access-label">予約</span>
-      <span>完全予約制（LINE または 予約フォームより）</span>
+      <span>完全予約制（予約フォームより）</span>
     </div>
     <div class="access-row">
       <span class="access-label">駐車場</span>
-      <span>駐車場はございません。近隣の有料駐車場をご利用ください。</span>
+      <span>なし（近隣の有料駐車場をご利用ください）</span>
     </div>
+    <figure class="access-photo"><img src="images/hero.jpg" alt="陽 -Akari- サロンの入口"><figcaption>サロンの入口（「陽」の看板が目印です）</figcaption></figure>
     <div class="access-map" style="padding:0;overflow:hidden;">
       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d812.8!2d139.4966964!3d35.8903484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018db4cb82645d7%3A0x98fbf939dae7a98e!2z44Oe44K_44OL44OG44Kj55iC5b6M5pW054ip44O744Gq44Gh44KD44KT5pW054ip5L2T!5e0!3m2!1sja!2sjp!4v1" width="100%" height="240" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-    <div class="cta-block">
-      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
-        LINEでお問い合わせ
-      </a>
     </div>
   </div>
 </section>

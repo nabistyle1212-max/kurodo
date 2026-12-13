@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16780956151"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-16780956151');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1923407814695448');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<title>陽（Akari）｜川越・新河岸の産後ケアサロン</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FAF7F2;
+    --warm-white: #FEFCF9;
+    --sage: #8BA888;
+    --sage-light: #C8D9C6;
+    --sage-dark: #5C7A59;
+    --blush: #E8C4B8;
+    --blush-dark: #C99080;
+    --warm-brown: #6B4F3A;
+    --charcoal: #2C2C2C;
+    --mid-gray: #6B6B6B;
+    --light-gray: #E8E4DF;
+    --gold: #C4A882;
+    --font-serif: 'Noto Serif JP', 'Cormorant Garamond', serif;
+    --font-sans: 'Noto Sans JP', sans-serif;
+    --font-latin: 'Cormorant Garamond', serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--warm-white);
+    color: var(--charcoal);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.9;
+    overflow-x: hidden;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  section { padding: 80px 24px; }
+  .inner { max-width: 680px; margin: 0 auto; }
+
+  .section-label {
+    font-family: var(--font-latin);
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: var(--sage-dark);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  /* ── ボタン ── */
+  .btn-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #06C755;
+    color: #fff;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    box-shadow: 0 4px 16px rgba(6,199,85,0.25);
+  }
+  .btn-line:hover { opacity: 0.85; }
+  .btn-line svg { width: 22px; height: 22px; fill: #fff; flex-shrink: 0; }
+
+  .btn-reserve {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #D4ACAF;
+    color: #fff;
+    font-family: var(--font-serif);
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  .btn-reserve:hover { opacity: 0.85; }
+
+  .cta-block {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0 8px;
+  }
+  .cta-block .note {
+    font-size: 12px;
+    color: var(--mid-gray);
+    line-height: 1.8;
+  }
+
+  /* ══ 1. HERO ══ */
+  #hero {
+    background: var(--cream);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  #hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -80px;
+    width: 420px; height: 420px;
+    background: radial-gradient(circle, rgba(200,217,198,0.35) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  #hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: -60px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(232,196,184,0.25) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-inner { max-width: 680px; margin: 0 auto; padding: 100px 0 80px; position: relative; }
+  .hero-label {
+    font-family: var(--font-latin);
+    font-size: 13px;
+    letter-spacing: 0.3em;
+    color: var(--sage-dark);
+    display: block;
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.1s forwards;
+  }
+  .hero-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(26px, 5vw, 40px);
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--warm-brown);
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.25s forwards;
+  }
+  .hero-catch span {
+    display: inline-block;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 2px;
+  }
+  .hero-body {
+    font-size: 15px;
+    color: var(--mid-gray);
+    line-height: 2.1;
+    margin-bottom: 48px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.4s forwards;
+  }
+  .hero-body p { margin-bottom: 12px; }
+  .hero-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.55s forwards;
+  }
+  .hero-salon {
+    font-family: var(--font-serif);
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    color: var(--sage-dark);
+    margin-top: 40px;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.7s forwards;
+  }
+  .hero-catch-wrap {
+    position: relative;
+    overflow: hidden;
+    padding: 40px 0 56px;
+    margin-bottom: 36px;
+  }
+  .hero-catch-wrap::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(253,246,235,0.92) 0%, rgba(253,246,235,0.62) 48%, rgba(253,246,235,0.18) 100%);
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.25s forwards;
+  }
+  .hero-bg-photo {
+    position: absolute;
+    inset: 0;
+    transform: none;
+    width: 100%;
+    opacity: 0.55;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero-bg-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: 100% 0%;
+    display: block;
+  }
+  .hero-catch {
+    margin-bottom: 0;
+    opacity: 1;
+    animation: none;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-photo { display: none; }
+  .hero-salon-photo {
+    width: 100%;
+    margin-top: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    opacity: 0;
+    animation: fadeUp 0.9s ease 1s forwards;
+  }
+  .hero-salon-photo img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+  }
+  .hero-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    box-shadow: 0 8px 32px rgba(107,79,58,0.12);
+  }
+
+  /* ══ 2. WORRIES ══ */
+  #worries { background: var(--warm-white); }
+  .worries-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 400;
+    line-height: 1.8;
+    color: var(--warm-brown);
+    margin-bottom: 36px;
+  }
+  .check-list { list-style: none; margin-bottom: 40px; }
+  .check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--light-gray);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .check-list li::before {
+    content: '□';
+    color: var(--sage-dark);
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .worries-close {
+    padding: 24px 28px;
+    background: var(--cream);
+    border-left: 3px solid var(--sage);
+    font-family: var(--font-serif);
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--charcoal);
+  }
+
+  /* ══ 3. DIFFERENCE ══ */
+  #difference { background: var(--cream); }
+  .difference-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 400;
+    line-height: 1.8;
+    color: var(--warm-brown);
+    margin-bottom: 32px;
+  }
+  .diff-body { font-size: 15px; line-height: 2.1; margin-bottom: 32px; }
+  .diff-body p { margin-bottom: 14px; }
+  .diff-quote {
+    padding: 24px 28px;
+    background: var(--warm-white);
+    border-left: 3px solid var(--blush-dark);
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: var(--warm-brown);
+    line-height: 1.9;
+    margin-bottom: 32px;
+  }
+  .diff-cards { display: flex; flex-direction: column; gap: 16px; }
+  .diff-card {
+    background: var(--warm-white);
+    border-radius: 4px;
+    padding: 24px 28px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  .diff-card-num {
+    font-family: var(--font-latin);
+    font-size: 32px;
+    font-weight: 300;
+    color: var(--sage-light);
+    line-height: 1;
+    flex-shrink: 0;
+    width: 36px;
+  }
+  .diff-card-title {
+    font-family: var(--font-serif);
+    font-size: 15px;
+    color: var(--warm-brown);
+    margin-bottom: 6px;
+  }
+  .diff-card-desc { font-size: 14px; color: var(--mid-gray); line-height: 1.8; }
+
+  /* ══ 4. REASONS ══ */
+  #reasons { background: var(--warm-white); }
+  .reasons-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 400;
+    line-height: 1.8;
+    color: var(--warm-brown);
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .reason-list { display: flex; flex-direction: column; gap: 24px; }
+  .reason-item {
+    background: var(--cream);
+    border-radius: 4px;
+    padding: 28px;
+    border-left: 3px solid var(--sage);
+  }
+  .reason-num {
+    font-family: var(--font-latin);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--sage-dark);
+    display: block;
+    margin-bottom: 10px;
+  }
+  .reason-title {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--warm-brown);
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+  .reason-desc { font-size: 14px; color: var(--mid-gray); line-height: 1.9; }
+
+  /* ══ 5. OFFER① ══ */
+  #offer { background: #F2EDE6; text-align: center; }
+  .offer-tag {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    padding: 5px 16px;
+    margin-bottom: 28px;
+    color: var(--warm-brown);
+  }
+  .offer-title {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 400;
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: var(--charcoal);
+  }
+  .offer-price {
+    font-family: var(--font-latin);
+    font-size: clamp(52px, 10vw, 72px);
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    color: var(--blush-dark);
+    line-height: 1;
+    margin: 8px 0 4px;
+  }
+  .offer-unit { font-size: 16px; color: var(--mid-gray); margin-bottom: 6px; }
+  .offer-original { font-size: 13px; color: var(--mid-gray); text-decoration: line-through; margin-bottom: 28px; }
+  .offer-menu {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+  }
+  .offer-menu span {
+    background: rgba(255,255,255,0.7);
+    border-radius: 2px;
+    padding: 6px 18px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+  }
+  .lp-photo { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+  .price-list { max-width: 380px; margin: 4px auto 34px; }
+  .price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 15px 6px;
+    border-bottom: 1px solid rgba(107,79,58,0.15);
+  }
+  .price-row:last-child { border-bottom: none; }
+  .price-name { font-family: var(--font-serif); font-size: 16px; color: var(--charcoal); }
+  .price-value {
+    font-family: var(--font-latin);
+    font-size: 30px;
+    font-weight: 300;
+    letter-spacing: 0.03em;
+    color: var(--blush-dark);
+    line-height: 1;
+  }
+
+  /* ══ 6. WHY PRICE ══ */
+  #why-price { background: var(--warm-white); }
+  .why-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 400;
+    color: var(--warm-brown);
+    margin-bottom: 28px;
+    line-height: 1.8;
+  }
+  .why-body { font-size: 15px; line-height: 2.1; }
+  .why-body p { margin-bottom: 16px; }
+  .why-promise {
+    margin-top: 32px;
+    padding: 28px;
+    border: 1px solid var(--sage-light);
+    border-radius: 2px;
+    font-family: var(--font-serif);
+    font-size: 15px;
+    line-height: 2;
+    color: var(--charcoal);
+    background: rgba(200,217,198,0.08);
+  }
+
+  /* ══ 推薦（恩師） ══ */
+  #recommend { background: var(--cream); }
+  .recommend-card {
+    background: var(--warm-white);
+    border: 1px solid var(--blush);
+    border-radius: 16px;
+    padding: 28px 24px 32px;
+    text-align: center;
+  }
+  .recommend-photo img {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  .recommend-quote {
+    font-family: var(--font-serif);
+    font-size: 14px;
+    line-height: 2;
+    color: var(--charcoal);
+    margin: 24px auto 0;
+    max-width: 520px;
+    text-align: left;
+  }
+  .recommend-name {
+    font-family: var(--font-serif);
+    font-size: 15px;
+    color: var(--warm-brown);
+    margin-top: 22px;
+  }
+  .recommend-name span {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--mid-gray);
+    margin-top: 5px;
+    letter-spacing: 0.04em;
+  }
+  .recommend-head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 10px;
+  }
+  .recommend-head .reviews-catch { margin-bottom: 0; }
+  .recommend-head-name {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: var(--warm-brown);
+  }
+  .recommend-head-name small {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--mid-gray);
+    margin-left: 8px;
+    letter-spacing: 0.04em;
+  }
+
+  /* ══ 7. REVIEWS ══ */
+  #reviews { background: var(--cream); }
+  .reviews-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 400;
+    color: var(--warm-brown);
+    margin-bottom: 10px;
+    line-height: 1.8;
+  }
+  .reviews-sub { font-size: 13px; color: var(--mid-gray); margin-bottom: 36px; }
+  .reviews-photo-wrap { text-align: center; margin: 32px 0; }
+  .reviews-photo { width: 100%; max-width: 480px; border-radius: 16px; object-fit: cover; height: 360px; object-position: center 55%; }
+  .review-cards { display: flex; flex-direction: column; gap: 20px; }
+  .review-card {
+    background: var(--warm-white);
+    border-radius: 4px;
+    padding: 24px 28px;
+  }
+  .review-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .review-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--sage-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: var(--sage-dark);
+    flex-shrink: 0;
+  }
+  .review-stars { color: #F5A623; font-size: 14px; letter-spacing: 2px; display: block; }
+  .review-date { font-size: 11px; color: var(--mid-gray); }
+  .review-text { font-size: 14px; line-height: 1.9; color: var(--charcoal); }
+  .review-source { margin-top: 10px; font-size: 11px; color: var(--mid-gray); letter-spacing: 0.06em; }
+
+  /* ══ 8. FAQ ══ */
+  #faq { background: var(--warm-white); }
+  .faq-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 400;
+    color: var(--warm-brown);
+    margin-bottom: 40px;
+    line-height: 1.8;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--light-gray);
+  }
+  .faq-item:first-of-type { border-top: 1px solid var(--light-gray); }
+  .faq-q {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 24px 0;
+    font-family: inherit;
+  }
+  .faq-q-label {
+    font-family: var(--font-latin);
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--sage-dark);
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .faq-q-text {
+    font-family: var(--font-serif);
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--charcoal);
+    line-height: 1.7;
+    flex: 1;
+  }
+  .faq-q-icon {
+    flex-shrink: 0;
+    width: 16px; height: 16px;
+    position: relative;
+    margin-top: 5px;
+    transition: transform 0.3s ease;
+  }
+  .faq-q-icon::before,
+  .faq-q-icon::after {
+    content: '';
+    position: absolute;
+    background: var(--sage-dark);
+    transition: opacity 0.3s ease;
+  }
+  .faq-q-icon::before { top: 7px; left: 0; width: 16px; height: 2px; }
+  .faq-q-icon::after { top: 0; left: 7px; width: 2px; height: 16px; }
+  .faq-item.open .faq-q-icon::after { opacity: 0; }
+  .faq-a {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding: 0;
+    transition: max-height 0.35s ease, opacity 0.3s ease, padding 0.35s ease;
+  }
+  .faq-item.open .faq-a {
+    max-height: 600px;
+    opacity: 1;
+    padding: 0 0 24px;
+  }
+  .faq-a-label {
+    font-family: var(--font-latin);
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--blush-dark);
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .faq-a-text { font-size: 14px; color: var(--mid-gray); line-height: 1.9; }
+
+  /* ══ 9. ABOUT ══ */
+  #about { background: var(--cream); }
+  .about-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 400;
+    color: var(--warm-brown);
+    margin-bottom: 36px;
+    line-height: 1.8;
+  }
+  .about-profile {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 32px;
+    margin-bottom: 36px;
+    align-items: start;
+  }
+  @media (max-width: 560px) { .about-profile { grid-template-columns: 1fr; } }
+  .img-placeholder {
+    width: 100%;
+    border-radius: 4px;
+    background: var(--light-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--mid-gray);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+  .img-placeholder.portrait { height: 240px; }
+  .about-img-name {
+    font-family: var(--font-serif);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--mid-gray);
+    margin-top: 10px;
+    text-align: center;
+    line-height: 1.8;
+  }
+  .about-body { font-size: 15px; line-height: 2.1; }
+  .about-body p { margin-bottom: 14px; }
+  .about-mission {
+    padding: 24px 28px;
+    background: var(--warm-white);
+    border-left: 3px solid var(--blush-dark);
+    font-family: var(--font-serif);
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--warm-brown);
+    margin-bottom: 28px;
+  }
+  .license-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .license-list li {
+    font-size: 13px;
+    color: var(--mid-gray);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .license-list li::before {
+    content: '';
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--sage);
+    flex-shrink: 0;
+  }
+
+  /* ══ 10. OFFER② ══ */
+  #offer2 { background: #EDE4D8; color: var(--charcoal); text-align: center; }
+  #offer2 .offer-tag { border-color: var(--gold); color: var(--warm-brown); }
+  #offer2 .offer-title { color: var(--warm-brown); }
+  #offer2 .offer-price { color: var(--blush-dark); }
+  #offer2 .offer-unit,
+  #offer2 .offer-original { color: var(--mid-gray); }
+  #offer2 .offer-menu span { background: rgba(255,255,255,0.6); color: var(--charcoal); }
+  #offer2 .cta-block .note { color: var(--mid-gray); }
+  #offer2 .btn-reserve {
+    background: #D4ACAF;
+  }
+
+  /* ══ 11. ACCESS ══ */
+  #access { background: var(--warm-white); }
+  .access-catch {
+    font-family: var(--font-serif);
+    font-size: clamp(16px, 3vw, 22px);
+    font-weight: 400;
+    color: var(--warm-brown);
+    margin-bottom: 32px;
+    line-height: 1.8;
+  }
+  .access-row {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--light-gray);
+  }
+  .access-row:first-of-type { border-top: 1px solid var(--light-gray); }
+  .access-label {
+    font-family: var(--font-serif);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--sage-dark);
+    flex-shrink: 0;
+    width: 64px;
+    margin-top: 2px;
+  }
+  .access-map {
+    width: 100%;
+    height: 240px;
+    background: var(--light-gray);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: var(--mid-gray);
+    margin: 32px 0;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--charcoal);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+  }
+  .footer-name {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 8px;
+    letter-spacing: 0.18em;
+  }
+</style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <span class="hero-label">Postnatal Care Salon · Kawagoe, Saitama</span>
+    <div class="hero-catch-wrap">
+      <div class="hero-bg-photo">
+        <img src="images/mother-baby.jpg" alt="">
+      </div>
+      <h1 class="hero-catch">
+        産後の痛みは、<br>
+        <span>当たり前じゃない</span>。
+      </h1>
+    </div>
+    <p class="hero-sub" style="font-family:var(--font-serif);font-size:clamp(16px,2.6vw,20px);color:var(--sage-dark);line-height:1.9;margin:0 0 26px;opacity:0;animation:fadeUp 0.9s ease 0.35s forwards;">腰・股関節・肩の痛みに、3か月かけて向き合う。<br>
+      痛みに特化した、助産師による伴走型・産後リハビリ整体。</p>
+    <div class="hero-body">
+      <p>助産師が一人ひとりに合わせるパーソナル整体で、<br>
+      痛みの原因になる姿勢・呼吸・身体の使い方を整え、<br>
+      運動を再開できる身体づくりまでサポートします。</p>
+    </div>
+    <div class="hero-cta">
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">初回評価・体験 8,800円 のご予約 →</a>
+    </div>
+    <p class="hero-salon">陽 -Akari- ｜ マタニティ産後専門整体・赤ちゃん整体</p>
+    <div class="hero-salon-photo">
+      <img src="images/hero.jpg" alt="陽 -Akari- サロン外観">
+    </div>
+  </div>
+</section>
+
+<!-- 2. WORRIES -->
+<section id="worries">
+  <div class="inner reveal">
+    <span class="section-label">Your Worries</span>
+    <h2 class="worries-catch">産後のママ、こんなお悩みありませんか？</h2>
+    <ul class="check-list">
+      <li>腰や股関節の痛みが続いている</li>
+      <li>抱っこや授乳で肩・首がガチガチになった</li>
+      <li>疲れているのに、なかなか眠れない</li>
+      <li>産後太りが気になる、体型が戻らない</li>
+      <li>歩行に違和感・膝や股関節が痛い</li>
+      <li>骨盤がグラグラする感じがする</li>
+      <li>赤ちゃんを連れて行ける整体が見つからない</li>
+      <li>育児の不安や悩みを相談できる場所がない</li>
+      <li>赤ちゃんのこと専門家に相談したい</li>
+    </ul>
+    <div class="worries-close">
+      その痛み、あなたのせいではありません。<br>
+      産後の体には、原因に合わせた専門のケアが必要です。
+    </div>
+    <div class="cta-block" style="margin-top:40px;">
+      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
+        LINEでお問い合わせ
+      </a>
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">ご予約はこちら →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. DIFFERENCE -->
+<section id="difference">
+  <div class="inner reveal">
+    <span class="section-label">Why Akari</span>
+    <h2 class="difference-catch">産後の痛みは、<br>骨盤矯正だけで変わりますか？</h2>
+    <div style="margin:8px 0 30px; border-radius:12px; overflow:hidden;">
+      <img src="images/room.jpg" alt="陽（Akari）の施術ルーム。施術ベッドと赤ちゃん用ベッドを完備した完全プライベート空間" class="lp-photo">
+    </div>
+    <div class="diff-body">
+      <p>産後の骨盤矯正に通ったけど、電気治療がほとんどだった——そんな声をよく聞きます。</p>
+      <p>陽（Akari）は、疼痛特化型の産後整体です。助産師として19年間産後のママたちと関わり続けてきた経験をもとに、痛みの場所だけでなく、なぜ痛むのか — 姿勢・呼吸・身体の使い方まで評価し、一人ひとりの状態に合わせて手技でしっかり整えます。</p>
+    </div>
+    <div class="diff-quote">
+      「お一人おひとりのお体に合わせた施術をご提供します。」<br>
+      <span style="font-size:13px;color:var(--mid-gray);">— 施術方針</span>
+    </div>
+    <div class="diff-cards">
+      <div class="diff-card">
+        <div class="diff-card-num">1</div>
+        <div>
+          <div class="diff-card-title">疼痛特化型・助産師による産後整体</div>
+          <div class="diff-card-desc">一般の整体と異なるところは、妊娠・出産・産後まで熟知した助産師が、あなたの痛みの原因を評価して対応します。医療の視点から安心して受けられます。</div>
+        </div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-card-num">2</div>
+        <div>
+          <div class="diff-card-title">電気治療ではない、手技で整える優しい整体</div>
+          <div class="diff-card-desc">オーダーメイドで全身を整えます。施術後に「体が軽くなった」と感じていただける丁寧なアプローチ。ボキボキしない整体です。</div>
+        </div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-card-num">3</div>
+        <div>
+          <div class="diff-card-title">赤ちゃんと一緒に通える</div>
+          <div class="diff-card-desc">赤ちゃんと一緒で大丈夫。泣いていても、誰かを気にする心配はありません。ベビーベッドやおもちゃもご用意しています。<br><strong>毎週月・木 10:00〜14:00は無料託児サービス</strong>もご利用ください。</div>
+        </div>
+      </div>
+      <div class="diff-card">
+        <div class="diff-card-num">4</div>
+        <div>
+          <div class="diff-card-title">完全予約制・完全プライベート空間</div>
+          <div class="diff-card-desc">他のお客様と時間が重なりません。ゆっくり、安心して施術に集中できます。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. REASONS -->
+<section id="reasons">
+  <div class="inner reveal">
+    <span class="section-label">5 Reasons</span>
+    <h2 class="reasons-catch">陽（Akari）が選ばれる<br>5つの理由</h2>
+    <div class="reason-list">
+      <div class="reason-item">
+        <span class="reason-num">Reason 01</span>
+        <div class="reason-title">助産師歴19年。産後ママと赤ちゃんのことを熟知しています</div>
+        <div class="reason-desc">産院での勤務経験をもとに、産後の体の変化・育児の悩みに専門的に対応。一般的な整体師とは異なる視点で、ママと赤ちゃん両方をサポートします。</div>
+      </div>
+      <div class="reason-item">
+        <span class="reason-num">Reason 02</span>
+        <div class="reason-title">赤ちゃん連れOK。無料託児サービスもご用意</div>
+        <div class="reason-desc">授乳・おむつ替えもOK。泣いてしまっても大丈夫。赤ちゃんのペースに合わせながら、ゆっくり施術を進めます。<br>さらに、<strong>毎週月・木 10:00〜14:00は無料託児サービス</strong>をご用意。「預け先がないから通えない」を、なくしました。</div>
+      </div>
+      <div class="reason-item">
+        <span class="reason-num">Reason 03</span>
+        <div class="reason-title">完全予約制・貸切プライベートサロン</div>
+        <div class="reason-desc">他のお客様と時間が重ならないので、周りの目を気にせず通えます。授乳や育児の悩みを気兼ねなく話せる環境を整えています。</div>
+      </div>
+      <div class="reason-item">
+        <span class="reason-num">Reason 04</span>
+        <div class="reason-title">育児の相談も一緒にできる</div>
+        <div class="reason-desc">産後リハビリ整体には、育児相談の時間もございます。体のケアと育児のサポートができるのは、ここだけです。</div>
+      </div>
+      <div class="reason-item">
+        <span class="reason-num">Reason 05</span>
+        <div class="reason-title">マタニティ〜産後まで継続してサポート</div>
+        <div class="reason-desc">妊娠中からご利用いただけます。経腟分娩は1ヶ月健診が終わってから、帝王切開は産後2ヶ月お傷が落ち着いてからが施術のタイミングです。</div>
+      </div>
+    </div>
+    <div style="margin:36px 0 0; border-radius:12px; overflow:hidden;">
+      <img src="images/kids-space-2.jpg" alt="無料託児スペースで、スタッフが赤ちゃんと笑顔で一緒に遊ぶ様子" class="lp-photo">
+    </div>
+  </div>
+</section>
+
+<!-- ★ 推薦（恩師） -->
+<section id="recommend">
+  <div class="inner reveal">
+    <span class="section-label">Recommendation</span>
+    <div class="recommend-head">
+      <h2 class="reviews-catch">専門家からの推薦</h2>
+      <p class="recommend-head-name">波多真之先生<small>mamariso協会 代表／産前産後整体師</small></p>
+    </div>
+    <p class="reviews-sub">mamariso協会 認定</p>
+    <div class="recommend-card">
+      <div class="recommend-photo">
+        <img src="images/recommend-mariso.jpg" alt="mamariso協会より産前産後ケア専門整体師の認定を受ける志賀諒子と、まーぼー先生">
+      </div>
+      <p class="recommend-quote">
+        助産師としてお産の最前線で多くのママをケアしてきた志賀さんだからこそお勧めしたい！<br><br>
+        いつか起業したい！と思ってこれまで活動してきた志賀さんの何故を聞いたときに、女性として、助産師としてそして、母としての想いを聞くことが出来ました。<br><br>
+        自身の経験ももちろん、多くのママのお産に立ち会ってきたからこそ、妊娠中の体つくりや、お産に対する知識、産後の体、赤ちゃんの育児をもっと楽しんでほしいといつも志賀さんと話してます。<br><br>
+        さらに協会の中でも群を抜いて学ぶ姿勢が素晴らしい方です。<br><br>
+        学んで終わりではなく、常にもっと良くしたいと熱心に質問があります。その根底にはやはり助産師としての知識経験、同じ思いをする母としての想いがあると思います。<br><br>
+        「やれば変わる！」<br>
+        妊娠中に整体した方と産後に会った時にこんなに違うんだって連絡くれたのが仲間としてほんとに嬉しく思いました。<br><br>
+        みなさん志賀さんを頼ってみてください！
+      </p>    </div>
+  </div>
+</section>
+
+<!-- 5. OFFER① -->
+<section id="offer">
+  <div class="inner reveal">
+    <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
+    <h2 class="offer-title">まずは一度、体のことを<br>話しに来てください。</h2>
+    <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
+    <div class="price-list">
+      <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
+      <div class="price-row"><span class="price-name">マタニティ整体</span><span class="price-value">¥8,800</span></div>
+    </div>
+    <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
+    <div class="cta-block">
+      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
+        LINEでお問い合わせ
+      </a>
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">ご予約はこちら →</a>
+      <p class="note">営業日：月・水・木・金・土（隔週）｜定休日：火・日・祝<br>産後骨盤矯正は産後1ヶ月健診が終わってからお越しください</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. WHY PRICE -->
+<section id="why-price">
+  <div class="inner reveal">
+    <span class="section-label">Our Promise</span>
+    <h2 class="why-catch">初回価格でご案内する理由</h2>
+    <div class="why-body">
+      <p>陽（Akari）の初回は「お試し」ではありません。<br>
+      カウンセリングで体の状態をしっかり確認し、オーダーメイドで施術します。</p>
+      <p>価格を抑えているのは、産後のつらさを一人で抱え込まず、まず一度相談に来てほしいからです。</p>
+    </div>
+    <div class="why-promise">
+      助産師歴19年の産後ケア専門家が、<br>
+      丁寧に・楽しく・そっと整えます。<br>
+      ママと赤ちゃん、両方を照らせるサロンだからできることです。
+    </div>
+  </div>
+</section>
+
+<!-- 7. REVIEWS -->
+<section id="reviews">
+  <div class="inner reveal">
+    <span class="section-label">Google Reviews</span>
+    <h2 class="reviews-catch">多くのママが変化を実感されています</h2>
+    <p class="reviews-sub">Googleの口コミより</p>
+    <div class="reviews-photo-wrap">
+      <img src="images/review-photo.jpg" alt="施術の様子" class="reviews-photo">
+    </div>
+    <div class="review-cards">
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar">M</div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">7日前</span>
+          </div>
+        </div>
+        <p class="review-text">産後、身体中が痛く、寝返りをするのにも数十分、起き上がるのにも数十分かかるほどつらい日々を過ごしていました。<br><br>整形外科にも通いましたが、なかなか改善せず、どうしたらいいのか悩んでいた時に、助産師の方がやっているところなら自分の症状を伝えやすいのではないかと思い、Akariさんで施術を受けてみることにしました。<br><br>通い始めた頃は緊張していましたが、志賀さんがいつも笑顔で迎えてくださり、あっという間に通うことが楽しみになっていました。5ヶ月ほど通った今では、ぐっすり眠ることが出来るほど身体が楽になっています！あと少しで終わってしまうのが残念なほど、大切な時間を過ごさせていただいています(^^)<br><br>同じように産後の身体の痛みで悩んでいる方や、痛みだけでなく育児で悩んでいる方に、ぜひおすすめしたいです！</p>
+        <p class="review-source">Google レビュー</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar">M</div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">3週間前</span>
+          </div>
+        </div>
+        <p class="review-text">産後の身体が辛くずっと産後整体を探していました。助産師さんが整体をやってるという安心感、子どもを連れて行けるとこが良くこちらに通うようになりました。<br><br>5回ほど通っていますが、施術後は身体が楽になっています。心地よくて眠くなります。履けなかったお気に入りのズボンが履けるようになったのは嬉しすぎました！！<br><br>お店はすごく落ち着ける雰囲気で、志賀さんも話やすくいつも話すぎてしまっていますが、何でも受け止めてくれます。わたしの癒しの場です。<br><br>託児枠の予約が取れなくても、床にマットを敷いて子どもの目線に合わせて環境を整えてくださいます。子どもが遊んでるのを横目にしながら、施術してもらう時間が幸せです。</p>
+        <p class="review-source">Google レビュー</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar">M</div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">7週間前</span>
+          </div>
+        </div>
+        <p class="review-text">産後5ヶ月目です。歩行の違和感と膝の痛みがあり産後の骨盤矯正で通える場所を探していました。通える範囲に整体院はいくつかありましたが、マタニティ産後整体に特化しているところが今の私にはとても魅力に感じ伺わせていただきました。<br><br>予約制で貸切なので周りの目を気にせず通えますし、赤ちゃんと一緒に通えるのも強みです。助産師さんなので育児の悩みも相談できたり、自宅でのセルフトレーニング方法も教えていただけたりと、自分自身と赤ちゃんのこと両方の悩みを解決してくれるのは他に無いと思います。すでに数回通っており、徐々に痛みも和らいでいます。</p>
+        <p class="review-source">Google レビュー</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar">A</div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">10週間前</span>
+          </div>
+        </div>
+        <p class="review-text">産後整体で伺いました。ハンドマッサージでしっかり整えていただき施術後に体が軽くなった感覚がありました。またずっと痛かったところも伸ばしてもらい楽になりました。<br><br>以前他院では、少しマッサージしてもらってからその後ほとんどが電気治療だったため、こちらの店舗に出会えて良かったです。助産師さんということもあり普通の整体よりも安心して施術を受けることができ、育児についての相談にも乗っていただけて良かったです。</p>
+        <p class="review-source">Google レビュー</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div class="review-avatar">A</div>
+          <div class="review-meta">
+            <span class="review-stars">★★★★★</span>
+            <span class="review-date">30代・産後骨盤矯正</span>
+          </div>
+        </div>
+        <p class="review-text">産後の尿漏れや骨盤周りのグラつき、股関節の痛み等の症状に苦しんでいましたが、スタッフの方が助産師の資格を持っていること、マタニティ・産後整体に特化していること、赤ちゃん連れで良いこと等に惹かれ通い始めました。<br><br>初回の施術後から、歩行のしやすさや骨盤周りが軽くなったと感じました。継続して施術に通い、教えていただいたトレーニングを自宅ですることで症状が改善されてきています。<br><br>また、赤ちゃん整体で抱っこやケアの仕方も教えていただけたり、母乳育児についても相談に乗っていただけて、初めての育児でわからないことだらけの私にとっては本当にありがたい存在です。些細な疑問点や不安なことも随時相談できるので、こちらに通った後はいつも心身共にスッキリし、前向きな気持ちで育児ができています。</p>
+        <p class="review-source">Google レビュー</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section id="faq">
+  <div class="inner reveal">
+    <span class="section-label">FAQ</span>
+    <h2 class="faq-catch">よくあるご質問</h2>
+
+    <div class="faq-item" style="border-top:1px solid var(--light-gray);">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">産後いつから通えますか？</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">経腟分娩の方は産後1ヶ月健診が終わってからお越しください。帝王切開の方は産後2ヶ月たって、お傷の痛みが落ち着いてからであれば大丈夫です。産後数年経っていても産後であることには変わりありません。どうぞ気軽にご相談ください。</span>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">赤ちゃんが途中で泣いてしまったら？</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">大丈夫です。すぐそばで見られます。授乳・おむつ替えも随時OKです。赤ちゃんのペースに合わせて進めますので、遠慮なくお声がけください。</span>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">どんな服装で行けばいいですか？</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">動きやすいズボン、伸びやすい服でいらしてください。着替えのご用意は不要です。</span>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">妊娠中（マタニティ）でも通えますか？</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">はい、通えます。マタニティ専用メニューをご用意しています。妊娠の状態を確認しながら丁寧に対応いたします。ただし、切迫早産や前置胎盤等指摘されている方は施術出来かねます。心配な方は、医師にマタニティ整体を受けてもいいか許可をもらってください。施術後はお腹がふわふわになるので赤ちゃんのスペースも広がります。骨盤位の方は一度ご相談ください。</span>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">はじめてで一人で来るのが不安です</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">大丈夫です。まずカウンセリングから始めますので、いきなり施術ということはありません。不安なことは何でも教えてください。ご主人とご一緒に来院されてもかまいません。</span>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">支払方法は何が使えますか？</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">現金・クレジットカード・PayPay・メルペイ・d払いがご利用いただけます。</span>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button type="button" class="faq-q" aria-expanded="false">
+        <span class="faq-q-label">Q</span>
+        <span class="faq-q-text">予約のキャンセル・変更はできますか？</span>
+        <span class="faq-q-icon" aria-hidden="true"></span>
+      </button>
+      <div class="faq-a">
+        <span class="faq-a-label">A</span>
+        <span class="faq-a-text">キャンセルは前日までにご連絡ください。当日のキャンセルは施術料金の100%を申し受けます。ただし、日付の変更（ご予約の取り直し）の場合は無料です。ご連絡はLINEよりお願いいたします。</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 9. ABOUT -->
+<section id="about">
+  <div class="inner reveal">
+    <span class="section-label">About</span>
+    <h2 class="about-catch">助産師歴19年目の産後ケア専門家が、<br>担当します。</h2>
+    <div class="about-profile">
+      <div>
+        <img src="images/about.jpg" alt="志賀諒子" style="width:100%;border-radius:4px;display:block;">
+        <p class="about-img-name">志賀 諒子<br>Ryoko Shiga</p>
+      </div>
+      <div class="about-body">
+        <p>助産師として19年。<br>たくさんのママと赤ちゃんに寄り添ってきました。</p>
+        <p>その中で感じてきたのは、<br>本当に支えが必要なのは、退院して育児が始まってからだということ。</p>
+        <p>赤ちゃんを優先し、自分のことはいつも後回し。<br>そんなママを何度も見てきました。</p>
+        <p>だからこそ、<br>ママが自分の心と身体を大切にできる場所をつくりたい。</p>
+        <p>育児も、仕事も、自分の人生も。<br>どれも諦めてほしくない。</p>
+        <p>そんな想いから生まれたのが、陽（Akari）です。</p>
+        <p>ママと赤ちゃんの未来に、陽を灯す。</p>
+        <p>一人ひとりに寄り添い、これからも伴走していきます。</p>
+        <ul class="license-list">
+          <li>助産師免許・看護師免許</li>
+          <li>産前産後専門整体師</li>
+          <li>赤ちゃん整体師</li>
+        </ul>
+      </div>
+    </div>
+    <div class="about-mission">
+      「10年後も元気なママでいてほしい。<br>
+      そのための最初の一歩を、一緒に踏み出しましょう。」
+    </div>
+  </div>
+</section>
+
+<!-- 10. OFFER② -->
+<section id="offer2">
+  <div class="inner reveal">
+    <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
+    <h2 class="offer-title">10年後も元気なママでいるために。</h2>
+    <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
+    <div class="price-list">
+      <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
+      <div class="price-row"><span class="price-name">マタニティ整体</span><span class="price-value">¥8,800</span></div>
+    </div>
+    <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
+    <div class="cta-block">
+      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
+        LINEでお問い合わせ
+      </a>
+      <a href="https://reservia.jp/shop/reserve/926f805084?utm_source=route&utm_medium=homepage&utm_campaign=analysis&reserve_via=homepage" class="btn-reserve" target="_blank" rel="noopener">ご予約はこちら →</a>
+      <p class="note">営業日：月・水・木・金・土（隔週）｜定休日：火・日・祝</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. ACCESS -->
+<section id="access">
+  <div class="inner reveal">
+    <span class="section-label">Access</span>
+    <h2 class="access-catch">サロンへのアクセス</h2>
+    <div class="access-row" style="border-top:1px solid var(--light-gray);">
+      <span class="access-label">サロン名</span>
+      <span>マタニティ産後整体・赤ちゃん整体　陽 -Akari-</span>
+    </div>
+    <div class="access-row">
+      <span class="access-label">所在地</span>
+      <span>埼玉県川越市砂920-8 Kハイツ101</span>
+    </div>
+    <div class="access-row">
+      <span class="access-label">営業日</span>
+      <span>月・水・木・金・土（隔週）<br><span style="font-size:12px;color:var(--mid-gray);">定休日：火・日・祝</span></span>
+    </div>
+    <div class="access-row">
+      <span class="access-label">予約</span>
+      <span>完全予約制（LINE または 予約フォームより）</span>
+    </div>
+    <div class="access-row">
+      <span class="access-label">駐車場</span>
+      <span>駐車場はございません。近隣の有料駐車場をご利用ください。</span>
+    </div>
+    <div class="access-map" style="padding:0;overflow:hidden;">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d812.8!2d139.4966964!3d35.8903484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018db4cb82645d7%3A0x98fbf939dae7a98e!2z44Oe44K_44OL44OG44Kj55iC5b6M5pW054ip44O744Gq44Gh44KD44KT5pW054ip5L2T!5e0!3m2!1sja!2sjp!4v1" width="100%" height="240" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="cta-block">
+      <a href="https://lin.ee/V1Rg8Bm" class="btn-line" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.169 2 11.29c0 4.359 2.857 8.034 6.943 9.418.508.094.694-.223.694-.494 0-.244-.009-.891-.014-1.749-2.825.622-3.421-1.374-3.421-1.374-.462-1.189-1.128-1.505-1.128-1.505-.922-.638.07-.625.07-.625 1.02.073 1.556 1.059 1.556 1.059.906 1.573 2.378 1.118 2.956.855.092-.664.354-1.118.644-1.375-2.255-.26-4.625-1.143-4.625-5.088 0-1.124.394-2.043 1.04-2.764-.104-.258-.451-1.307.099-2.724 0 0 .847-.276 2.775 1.051A9.527 9.527 0 0 1 12 6.836c.857.004 1.72.117 2.526.344 1.926-1.327 2.771-1.051 2.771-1.051.552 1.417.205 2.466.101 2.724.648.721 1.039 1.64 1.039 2.764 0 3.955-2.374 4.825-4.636 5.079.365.318.69.947.69 1.908 0 1.378-.013 2.489-.013 2.828 0 .274.184.593.699.493C19.146 19.32 22 15.647 22 11.29 22 6.169 17.523 2 12 2z"/></svg>
+        LINEでお問い合わせ
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-name">陽 -Akari-</p>
+  <p>マタニティ・産後専門 赤ちゃん連れOKサロン｜川越・新河岸</p>
+  <p style="margin-top:16px;">© 陽 Akari All Rights Reserved.</p>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+<!-- FAQアコーディオン: 質問をタップで答えを開閉 -->
+<script>
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+</script>
+<!-- 予約ボタンのクリックをGoogle広告のコンバージョンとして計測 -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.btn-reserve').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-16780956151/7MZiCP7Cg9UcEPej5ME-'
+        });
+      });
+    });
+  });
+</script>
+<!-- Metaピクセル: リザービアの予約ボタンクリックでLeadを発火（PageViewは<head>のまま） -->
+<script>
+  (function () {
+    function bindReservaLead() {
+      var buttons = document.querySelectorAll('a[href*="reservia.jp"]');
+      buttons.forEach(function (btn) {
+        if (btn.dataset.fbLeadBound === '1') { return; }
+        btn.dataset.fbLeadBound = '1';
+        btn.addEventListener('click', function () {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Lead');
+          }
+        });
+      });
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bindReservaLead);
+    } else {
+      bindReservaLead();
+    }
+  })();
+</script>
+</body>
+</html>
