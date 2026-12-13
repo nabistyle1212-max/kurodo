@@ -1068,6 +1068,20 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
   .access-photo { margin: 0 0 16px; }
   .access-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 12px; }
   .access-photo figcaption { font-size: 12px; color: var(--mid-gray); text-align: center; margin-top: 6px; }
+  /* 初回価格の見せ方 */
+  .first-price { text-align: center; margin: 6px auto 34px; }
+  .fp-badge { display: inline-block; background: var(--blush-dark); color: #fff; font-size: 15px; font-weight: 700; letter-spacing: 0.06em; padding: 8px 20px; border-radius: 999px; margin: 0 0 14px; }
+  .fp-badge strong { font-size: 18px; }
+  .fp-sep { opacity: 0.7; margin: 0 4px; }
+  .fp-price { margin: 0; line-height: 1; color: var(--blush-dark); }
+  .fp-num { font-family: var(--font-latin); font-size: 56px; font-weight: 500; letter-spacing: 0.02em; }
+  .fp-yen { font-size: 22px; font-weight: 700; margin-left: 2px; }
+  .fp-tax { font-size: 14px; color: var(--mid-gray); margin-left: 4px; }
+  @media (max-width: 600px) {
+    .fp-badge { font-size: 14px; padding: 7px 16px; }
+    .fp-badge strong { font-size: 16px; }
+    .fp-num { font-size: 48px; }
+  }
 </style>
 </head>
 <body>
@@ -1320,9 +1334,9 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
   <div class="inner reveal">
     <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
     <h2 class="offer-title">一人で悩まず、<br>まずは一度ご相談ください。</h2>
-    <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
-    <div class="price-list">
-      <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
+    <div class="first-price">
+      <p class="fp-badge">初めての方限定<span class="fp-sep">｜</span><strong>50％OFF</strong></p>
+      <p class="fp-price"><span class="fp-num">8,800</span><span class="fp-yen">円</span><span class="fp-tax">（税込）</span></p>
     </div>
     <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
     <div class="first-flow">
@@ -1432,9 +1446,9 @@ src="https://www.facebook.com/tr?id=1923407814695448&ev=PageView&noscript=1"
     <img src="images/photo-wreath.jpg" alt="陽（Akari）のサロンに飾っているパンパスグラスのリース" class="offer2-wreath">
     <span class="offer-tag">FIRST VISIT CAMPAIGN</span>
     <h2 class="offer-title">10年後も元気な<br>ママでいるために。</h2>
-    <p class="offer-unit" style="margin-bottom:18px;">初回限定価格（税込）</p>
-    <div class="price-list">
-      <div class="price-row"><span class="price-name">産後整体</span><span class="price-value">¥8,800</span></div>
+    <div class="first-price">
+      <p class="fp-badge">初めての方限定<span class="fp-sep">｜</span><strong>50％OFF</strong></p>
+      <p class="fp-price"><span class="fp-num">8,800</span><span class="fp-yen">円</span><span class="fp-tax">（税込）</span></p>
     </div>
     <p class="note" style="font-size:12px;color:var(--mid-gray);line-height:1.8;margin:-18px 0 30px;">※赤ちゃん整体は、産後整体をご利用の方のみにご提供しています。<br>赤ちゃん整体のみでの受付は終了しました。</p>
     <div class="cta-block">
