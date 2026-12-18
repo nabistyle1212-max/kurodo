@@ -8,6 +8,9 @@ kurodo-backup-*.zip
 # ローカルツール（サイト本体と無関係）
 screenshot-tool/
 
+# Claude Code のPCごとの設定（PCのユーザー名やフォルダの場所が入る）
+.claude/settings.local.json
+
 # OS / エディタ
 Thumbs.db
 .DS_Store
