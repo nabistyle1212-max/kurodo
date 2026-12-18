@@ -1,0 +1,16 @@
+# === 非公開情報・ローカル用ファイル（公開リポジトリに入れない） ===
+# このリポジトリは GitHub Pages 公開のため public。
+# 引き継ぎメモは広告アカウント番号・計測IDなどを含むので push 禁止。
+引き継ぎメモ.md
+/*.zip
+kurodo-backup-*.zip
+
+# ローカルツール（サイト本体と無関係）
+screenshot-tool/
+
+# OS / エディタ
+Thumbs.db
+.DS_Store
+
+# 旧HPのバックアップ（2026-12-18 multi/ に差し替え前）
+hp-backup-*/
