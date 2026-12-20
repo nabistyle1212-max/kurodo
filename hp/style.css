@@ -1188,3 +1188,4 @@
   .review-more { display: block; margin: 10px 0 0 auto; padding: 4px 0; background: none; border: none; color: var(--blush-dark); font-size: 13px; font-weight: 500; cursor: pointer; font-family: inherit; }
   .review-more::after { content: " ▼"; font-size: 10px; }
   .review-more[aria-expanded="true"]::after { content: " ▲"; }
+  .reviews-photo--wide { height: auto; aspect-ratio: 4 / 3; }
