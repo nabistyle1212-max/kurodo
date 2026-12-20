@@ -1183,3 +1183,8 @@
     }
     .mobile-pagenav a.active { background: #8B7D6E; color: #fff; border-color: #8B7D6E; }
   }
+  .voice-subhead { font-family: var(--font-serif, inherit); font-size: 18px; font-weight: 500; color: var(--warm-brown); text-align: center; margin: 48px 0 20px; letter-spacing: .06em; }
+  .review-text.is-folded { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; }
+  .review-more { display: block; margin: 10px 0 0 auto; padding: 4px 0; background: none; border: none; color: var(--blush-dark); font-size: 13px; font-weight: 500; cursor: pointer; font-family: inherit; }
+  .review-more::after { content: " ▼"; font-size: 10px; }
+  .review-more[aria-expanded="true"]::after { content: " ▲"; }
