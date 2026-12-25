@@ -195,53 +195,6 @@
     opacity: 0;
     animation: fadeUp 0.8s ease 0.1s forwards;
   }
-  .hero-catch-wrap {
-    position: relative;
-    margin-bottom: 26px;
-    opacity: 0;
-    animation: fadeUp 0.9s ease 0.25s forwards;
-  }
-  .hero-bg-photo {
-    position: absolute;
-    top: 50%;
-    left: 68%;
-    transform: translate(-50%, -50%);
-    width: 82%;
-    opacity: 0.28;
-    pointer-events: none;
-  }
-  .hero-bg-photo img {
-    width: 100%;
-    height: auto;
-    display: block;
-    -webkit-mask-image: radial-gradient(ellipse 72% 68% at 50% 50%, #000 42%, rgba(0,0,0,0.45) 68%, transparent 100%);
-    mask-image: radial-gradient(ellipse 72% 68% at 50% 50%, #000 42%, rgba(0,0,0,0.45) 68%, transparent 100%);
-  }
-  .hero-catch {
-    font-family: var(--font-serif);
-    font-size: clamp(26px, 5vw, 40px);
-    font-weight: 400;
-    line-height: 1.65;
-    color: var(--warm-brown);
-    position: relative;
-    z-index: 1;
-    text-shadow: 0 0 14px rgba(254,252,249,0.95), 0 0 6px rgba(254,252,249,0.95), 0 1px 2px rgba(254,252,249,0.9);
-  }
-  .hero-catch span {
-    display: inline-block;
-    border-bottom: 1px solid var(--gold);
-    padding-bottom: 2px;
-  }
-  .hero-sub {
-    font-family: var(--font-serif);
-    font-size: clamp(16px, 2.6vw, 20px);
-    color: var(--sage-dark);
-    line-height: 1.9;
-    margin: 0 0 26px;
-    opacity: 0;
-    animation: fadeUp 0.9s ease 0.35s forwards;
-    text-shadow: 0 0 10px rgba(254,252,249,0.9), 0 1px 2px rgba(254,252,249,0.9);
-  }
   .hero-body {
     font-size: 15px;
     color: var(--mid-gray);
@@ -268,20 +221,88 @@
     opacity: 0;
     animation: fadeUp 0.9s ease 0.7s forwards;
   }
-  .hero-salon-photo {
-    width: 100%;
-    margin-top: 20px;
-    border-radius: 12px;
-    overflow: hidden;
-    opacity: 0;
-    animation: fadeUp 0.9s ease 0.85s forwards;
+  /* 写真にキャッチコピーを重ねる（LPと同じ） */
+  #hero { font-weight: 400; --font-head: 'Zen Kaku Gothic New', 'Noto Sans JP', sans-serif; --mid-gray: #555; }
+  .hero-catch-wrap::before { content: ""; position: absolute; inset: 0; pointer-events: none; }
+  .hero-bg-photo { width: 100%; pointer-events: none; z-index: 0; }
+  .hero-bg-photo img { width: 100%; display: block; }
+  .hero-catch span { display: inline-block; }
+  .hero-wish {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--warm-brown);
+    margin-top: 14px;
   }
-  .hero-salon-photo img {
-    width: 100%;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    display: block;
-    border-radius: 12px;
+  .hero-catch-wrap {
+    position: relative; padding: 0; overflow: hidden; margin-bottom: 32px;
+    border-radius: 16px; box-shadow: 0 8px 28px rgba(107,79,58,0.14);
+    animation: fadeUp 0.9s ease 0.1s both;
+  }
+  .hero-catch-wrap::before {
+    display: block; opacity: 1; animation: none; z-index: 1;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.88) 0%, rgba(255,255,255,0.6) 30%, rgba(255,255,255,0) 55%);
+  }
+  .hero-bg-photo { position: relative; inset: auto; opacity: 1; margin: 0; }
+  .hero-bg-photo img {
+    height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 100%;
+  }
+  .hero-copy { position: absolute; top: 5%; left: 6%; right: 6%; z-index: 2; }
+  .hero-catch-wrap .hero-catch {
+    position: static; margin: 0; font-family: var(--font-head); font-weight: 700;
+    font-size: min(36px, 5vw); line-height: 1.5;
+    color: #5a3e2b; text-shadow: 0 0 10px rgba(255,255,255,0.95), 0 0 3px rgba(255,255,255,0.9);
+  }
+  .hero-catch-wrap .hero-sub {
+    margin: 12px 0 0; font-family: var(--font-head); font-weight: 700;
+    font-size: clamp(14px, 1.5vw, 16px); line-height: 1.75; color: var(--sage-dark);
+    text-shadow: 0 0 8px rgba(255,255,255,0.95), 0 0 3px rgba(255,255,255,0.9);
+  }
+  .hero-catch-wrap .hero-catch span { border-bottom: none; padding-bottom: 0; }
+  .hero-catch-wrap .sp-br { display: inline; }
+  .hero-catch-wrap .hero-catch u { text-decoration: none; border-bottom: 2px solid #C98E8F; padding-bottom: 2px; }
+  @media (max-width: 600px) {
+    /* スマホ：横長の写真のまま、左上の白い壁に文字を重ねる */
+    .hero-catch-wrap::before {
+      background: linear-gradient(to right, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.55) 45%, rgba(255,255,255,0) 70%);
+    }
+    .hero-bg-photo img { aspect-ratio: 3 / 2; object-position: 50% 100%; }
+    .hero-copy { top: 11px; left: 13px; right: auto; }
+    .hero-catch-wrap .hero-catch { font-size: clamp(19px, 6vw, 24px); line-height: 1.4; }
+    .hero-catch-wrap .hero-catch u { border-bottom-width: 1.5px; }
+    .hero-catch-wrap .sp-br { display: inline; }
+    .hero-catch-wrap .hero-catch span { white-space: normal; }
+    .hero-catch-wrap .hero-sub { font-size: clamp(10px, 2.9vw, 12px); line-height: 1.55; margin-top: 6px; }
+  }
+  .feature-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; opacity: 0; animation: fadeUp 0.9s ease 0.5s forwards; }
+  .feature-tags li {
+    background: #fff;
+    border: 1px solid var(--blush);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-family: var(--font-head);
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--warm-brown);
+    line-height: 1.5;
+  }
+
+  .reserve-ease { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 2px; }
+  .hero-cta { align-items: center; }
+  .hero-cta .reserve-ease { justify-content: center; }
+  .reserve-ease li {
+    background: var(--cream);
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--warm-brown);
+  }
+  .reserve-ease li::before { content: '✓ '; color: var(--sage-dark); font-weight: 700; }
+
+  #hero .btn-reserve {
+    background: #C98E8F; font-family: var(--font-head); font-weight: 700;
+    font-size: 16px; padding: 18px 40px; box-shadow: 0 4px 16px rgba(201,142,143,0.35);
   }
 
   /* ══ 2. WORRIES ══ */
@@ -331,6 +352,7 @@
     color: var(--warm-brown);
     margin-bottom: 32px;
   }
+  .difference-catch.one-line { white-space: nowrap; letter-spacing: 0; font-size: min(4vw, 26px); }
   .diff-body { font-size: 15px; line-height: 2.1; margin-bottom: 32px; }
   .diff-body p { margin-bottom: 14px; }
   .diff-quote {
